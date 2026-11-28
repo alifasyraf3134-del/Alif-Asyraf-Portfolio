@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="About Alif Asyraf and his personal background.">
+  <meta name="theme-color" content="#f8f1e9">
+  <title>About | Alif Asyraf</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- HEADER / NAVIGATION -->
+  <header class="header">
+    <a class="logo" href="index.html"><span class="logo-icon">A</span><span>ALIF ASYRAF<small>PERSONAL PORTFOLIO</small></span></a>
+    <button class="menu-btn" aria-label="Toggle menu" aria-expanded="false"><i></i><i></i></button>
+    <nav class="nav">
+      <a href="index.html" data-page="index.html">Home</a>
+      <a href="about.html" data-page="about.html">About</a>
+      <a href="education.html" data-page="education.html">Education</a>
+      <a href="skills.html" data-page="skills.html">Skills</a>
+      <a href="experience.html" data-page="experience.html">Experience</a>
+      <a href="family.html" data-page="family.html">Family</a>
+      <a href="hobbies.html" data-page="hobbies.html">Hobbies</a>
+      <a href="ambition.html" data-page="ambition.html">Ambition</a>
+      <a href="gallery.html" data-page="gallery.html">Gallery</a>
+      <a href="contact.html" data-page="contact.html" class="nav-contact">Contact ↗</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- PAGE TITLE -->
+    <section class="inner-hero wrap">
+      <div class="eyebrow">01 — GET TO KNOW ME</div>
+      <h1>Not just a name.<br><em>A story in progress.</em></h1>
+      <p class="inner-lead">A little introduction to the person behind this portfolio.</p>
+    </section>
+
+    <!-- ABOUT ME: photo + text -->
+    <section class="wrap about-layout">
+      <div class="about-image">
+        <img src="image/acap2.jpeg" alt="Personal photograph placeholder">
+        <span>PHOTO OF MYSELF</span>
+      </div>
+      <div class="about-copy">
+        <div class="eyebrow">HELLO THERE</div>
+        <h2>I'm Alif <em>Asyraf.</em></h2>
+        <p class="big-text">I believe that meaningful progress starts with curiosity, consistency and the willingness to keep learning.</p>
+        <p>I am an Information Management student at Universiti Teknologi MARA (UiTM). Through my studies, I have developed an interest in how information is organized, managed and made useful to people.</p>
+        <p>I enjoy learning through both academic work and practical experiences. I am also interested in exploring digital skills and understanding how technology can support the way information is handled.</p>
+        <div class="about-facts">
+          <div><small>FIELD OF STUDY</small><b>Information Management</b></div>
+          <div><small>PERSONAL VALUE</small><b>Continuous learning</b></div>
+          <div><small>LOCATION</small><b>Malaysia</b></div>
+          <div><small>UNIVERSITY</small><b>UiTM</b></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAVOURITE SONGS: cassette player -->
+    <section class="music">
+      <div class="wrap">
+        <div class="eyebrow">ON REPEAT</div>
+        <h2>My favourite <em>songs.</em></h2>
+        <p>Press a song to play the cassette.</p>
+
+        <div class="music-grid">
+          <div class="cassette" id="cassette">
+            <div class="cassette-label">
+              <small id="cassette-side">SIDE A · TRACK 01</small>
+              <b id="cassette-title">My Chemical Romance</b>
+            </div>
+            <div class="cassette-window"><div class="reel"></div><div class="reel"></div></div>
+          </div>
+
+          <div>
+            <!-- Each song: data-audio = path to the mp3 file (always use / not \) -->
+            <div class="tracklist"> 
+              <button class="track current" data-no="01" data-title="My Chemical Romance" data-audio="C:\Users\asyraf\Downloads\MyWebsite\media\Helena.mp3"><span>01</span><b>My Chemical Romance</b><i>▶</i></button>
+              <button class="track" data-no="02" data-title="For Revenge" data-audio="C:\Users\asyraf\Downloads\MyWebsite\media\Sadrah.mp3"><span>02</span><b>For Revenge</b><i>▶</i></button>
+              <button class="track" data-no="03" data-title="Insomniacks" data-audio="C:\Users\asyraf\Downloads\MyWebsite\media\Igauan Malam.mp3"><span>03</span><b>Insomniacks</b><i>▶</i></button>
+            </div>
+            <button class="btn primary play-btn" id="play-btn">▶ Play</button>
+            <audio id="player"></audio>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MOTTO -->
+    <section class="quote-band">
+      <div class="wrap">
+        <span>MY PERSONAL MOTTO</span>
+        <p>“Small improvements every day<br>lead to meaningful growth.”</p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <a class="logo footer-logo" href="index.html"><span class="logo-icon">A</span><span>ALIF ASYRAF<small>PERSONAL PORTFOLIO</small></span></a>
+      <p>Learning with purpose. Growing with intention.</p>
+      <span>© <span id="year"></span> ALIF ASYRAF</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
